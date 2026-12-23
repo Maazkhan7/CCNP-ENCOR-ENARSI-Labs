@@ -2,7 +2,7 @@
 
 Hands-on CCNP ENCOR and ENARSI labs by Maaz Khan: OSPF, EIGRP, BGP, switching, VPN and security. Each lab has its own repository with the topology, configuration and screenshots.
 
-**82 labs** · Other track: [CCNA Labs](https://github.com/Maazkhan7/CCNA-Labs) · Portfolio: [maazkhan7.github.io](https://maazkhan7.github.io)
+**82 labs** · Other tracks: [CCNA Labs](https://github.com/Maazkhan7/CCNA-Labs), [Network Automation Labs](https://github.com/Maazkhan7/Network-Automation-Labs) · Portfolio: [maazkhan7.github.io](https://maazkhan7.github.io)
 
 ## VPN and tunnels (4)
 
