@@ -2,9 +2,9 @@
 
 Hands-on CCNP ENCOR and ENARSI labs by Maaz Khan: OSPF, EIGRP, BGP, switching, VPN and security. Each lab has its own repository with the topology, configuration and screenshots.
 
-**82 labs** · Other tracks: [CCNA Labs](https://github.com/Maazkhan7/CCNA-Labs), [Network Automation Labs](https://github.com/Maazkhan7/Network-Automation-Labs) · Portfolio: [maazkhan7.github.io](https://maazkhan7.github.io)
+**83 labs** · Other tracks: [CCNA Labs](https://github.com/Maazkhan7/CCNA-Labs), [Network Automation Labs](https://github.com/Maazkhan7/Network-Automation-Labs) · Portfolio: [maazkhan7.github.io](https://maazkhan7.github.io)
 
-## VPN and tunnels (4)
+## VPN and tunnels (5)
 
 | Lab | Date |
 |---|---|
@@ -12,6 +12,7 @@ Hands-on CCNP ENCOR and ENARSI labs by Maaz Khan: OSPF, EIGRP, BGP, switching, V
 | [GRE Tunnel Connecting Two Branches over an ISP](https://github.com/Maazkhan7/GRE-Tunnel-Connecting-Two-Branches-over-an-ISP) | 17 Dec 2026 |
 | [GRE over IPsec VPN with OSPF and Tunnel Protection](https://github.com/Maazkhan7/GRE-over-IPsec-VPN-with-OSPF-and-Tunnel-Protection) | 19 Dec 2026 |
 | [Site to Site IPsec VPN IKEv1 AES 256 Crypto Map](https://github.com/Maazkhan7/Site-to-Site-IPsec-VPN-IKEv1-AES-256-Crypto-Map) | 19 Dec 2026 |
+| [Multi Site Enterprise GRE over IPsec BGP OSPF RIP EIGRP HSRP VRRP](https://github.com/Maazkhan7/Multi-Site-Enterprise-GRE-over-IPsec-BGP-OSPF-RIP-EIGRP-HSRP-VRRP) | 27 Dec 2026 |
 
 ## BGP (8)
 
