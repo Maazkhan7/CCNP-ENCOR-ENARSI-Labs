@@ -2,7 +2,7 @@
 
 Hands-on CCNP ENCOR and ENARSI labs by Maaz Khan: OSPF, EIGRP, BGP, switching, VPN and security. Each lab has its own repository with the topology, configuration and screenshots.
 
-**83 labs** · Other tracks: [CCNA Labs](https://github.com/Maazkhan7/CCNA-Labs), [Network Automation Labs](https://github.com/Maazkhan7/Network-Automation-Labs) · Portfolio: [maazkhan7.github.io](https://maazkhan7.github.io)
+**84 labs** · Other tracks: [CCNA Labs](https://github.com/Maazkhan7/CCNA-Labs), [Network Automation Labs](https://github.com/Maazkhan7/Network-Automation-Labs) · Portfolio: [maazkhan7.github.io](https://maazkhan7.github.io)
 
 ## VPN and tunnels (5)
 
@@ -95,7 +95,7 @@ Hands-on CCNP ENCOR and ENARSI labs by Maaz Khan: OSPF, EIGRP, BGP, switching, V
 | [OSPF NSSA Not So Stubby Area](https://github.com/Maazkhan7/OSPF-NSSA-Not-So-Stubby-Area) | 21 Oct 2026 |
 | [Layer 3 EtherChannel A Routed Port Channel with LACP and OSPF](https://github.com/Maazkhan7/Layer-3-EtherChannel-A-Routed-Port-Channel-with-LACP-and-OSPF) | 8 Dec 2026 |
 
-## EIGRP (10)
+## EIGRP (11)
 
 | Lab | Date |
 |---|---|
@@ -108,6 +108,7 @@ Hands-on CCNP ENCOR and ENARSI labs by Maaz Khan: OSPF, EIGRP, BGP, switching, V
 | [EIGRP Metric Calculation](https://github.com/Maazkhan7/-EIGRP-Metric-Calculation) | 20 Oct 2026 |
 | [EIGRP Authentication Plain vs MD5 the Key Chain Pitfall](https://github.com/Maazkhan7/EIGRP-Authentication-Plain-vs-MD5-the-Key-Chain-Pitfall) | 26 Oct 2026 |
 | [EIGRP Manual Route Summarization](https://github.com/Maazkhan7/EIGRP-Manual-Route-Summarization) | 26 Oct 2026 |
+| [EIGRP Stub Routing](https://github.com/Maazkhan7/EIGRP-Stub-Routing) | 30 Oct 2026 |
 | [SVI Core Router Routed Port and EIGRP](https://github.com/Maazkhan7/SVI-Core-Router-Routed-Port-and-EIGRP) | 1 Dec 2026 |
 
 ## RIP (4)
